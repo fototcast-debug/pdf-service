@@ -1,0 +1,25 @@
+/* Аудио: всё внутри .audio, цвета берутся из темы приложения */
+:root { --wave: #8a94a6; }
+.audio { padding-bottom: 80px; }
+.audio button, .audio .filebtn { min-height: 48px; border: 0; border-radius: 24px; padding: 6px 10px; background: var(--accent-soft); color: var(--accent); font-weight: 600; cursor: pointer; text-align: center; touch-action: manipulation; }
+.audio .filebtn { display: flex; align-items: center; justify-content: center; font-size: 14px; }
+.audio button:disabled { opacity: .45; cursor: default; }
+.audio .pri { background: var(--accent); color: var(--on-accent); }
+.audio .red { background: var(--danger); color: var(--surface); }
+.audio .wide { width: 100%; }
+.audio.busy { opacity: .4; pointer-events: none; }
+.audio .arow { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; margin-top: 8px; }
+.audio canvas { display: block; width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; touch-action: none; }
+.audio #over { height: 52px; }
+.audio #zoom { height: 170px; margin-top: 8px; }
+.audio #name { margin: 12px 0 6px; font-size: 14px; overflow-wrap: anywhere; }
+.audio #time { text-align: center; font-size: 32px; font-weight: 700; font-variant-numeric: tabular-nums; margin-top: 6px; }
+.audio #sum, .audio #folder { font-size: 14px; }
+.audio .acut { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--danger); border-radius: 14px; padding: 10px; margin-top: 8px; }
+.audio .edge { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.audio .edge span { flex: 1; font-variant-numeric: tabular-nums; }
+.audio .edge button { min-width: 64px; }
+.audio .actionbar { background: var(--bg); border-top: 1px solid var(--line); padding-top: 8px; }
+.audio .bar3 { grid-auto-flow: row; grid-template-columns: 2fr 1fr 2fr; margin-top: 0; }
+.audio #barmsg { font-size: 13px; color: var(--muted); margin-bottom: 6px; max-height: 3.8em; overflow: auto; overflow-wrap: anywhere; }
+.audio #barmsg:empty { display: none; }

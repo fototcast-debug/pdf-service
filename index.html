@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PDF service</title>
+<meta name="theme-color" content="#f5f6f8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="audio.css">
+</head>
+<body>
+<div id="app">
+  <main id="screen"></main>
+  <nav id="tabbar" aria-label="Разделы"></nav>
+</div>
+<div id="overlay" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg"></dialog>
+<noscript>Для работы приложения нужен JavaScript.</noscript>
+<script src="lib/pdf-lib.min.js"></script>
+<script src="lib/lame.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
